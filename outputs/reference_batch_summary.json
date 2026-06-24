@@ -1,0 +1,109 @@
+{
+  "total_orders": 38411,
+  "valid_orders": 36441,
+  "invalid_orders": 1970,
+  "error_counts": {
+    "PRICE_MISMATCH": 1165,
+    "INVALID_PHONE": 434,
+    "ORDER_MODE_CONFLICT": 395
+  },
+  "top_items_by_quantity": [
+    [
+      "Coffee",
+      7008
+    ],
+    [
+      "Paratha",
+      3178
+    ],
+    [
+      "Tea",
+      2221
+    ],
+    [
+      "Cocktails",
+      2056
+    ],
+    [
+      "Burgers",
+      1917
+    ],
+    [
+      "Filter Coffee",
+      1716
+    ],
+    [
+      "Pasta",
+      1676
+    ],
+    [
+      "Pizza",
+      1616
+    ],
+    [
+      "Garlic Bread",
+      1455
+    ],
+    [
+      "Lassi",
+      1374
+    ]
+  ],
+  "top_restaurants_by_revenue": [
+    {
+      "restaurant_id": "9981",
+      "restaurant_name": "YORK St.",
+      "total_revenue": 521401.6
+    },
+    {
+      "restaurant_id": "8892",
+      "restaurant_name": "The Yellow Submarine",
+      "total_revenue": 354088.66
+    },
+    {
+      "restaurant_id": "11885",
+      "restaurant_name": "Rural Blues",
+      "total_revenue": 325818.22
+    },
+    {
+      "restaurant_id": "9865",
+      "restaurant_name": "Prost Brew Pub",
+      "total_revenue": 299343.35
+    },
+    {
+      "restaurant_id": "10830",
+      "restaurant_name": "AB's - Absolute Barbecues",
+      "total_revenue": 296711.01
+    }
+  ],
+  "peak_hour_utc": [
+    21,
+    4147
+  ],
+  "off_peak_hour_utc": [
+    4,
+    322
+  ],
+  "top_cities_by_revenue": [
+    [
+      "Marathahalli",
+      1226617.02
+    ],
+    [
+      "Whitefield",
+      1156073.52
+    ],
+    [
+      "Indiranagar",
+      1072996.84
+    ],
+    [
+      "Brigade Road",
+      1009355.88
+    ],
+    [
+      "Malleshwaram",
+      972324.53
+    ]
+  ]
+}
