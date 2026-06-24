@@ -1,0 +1,36 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Jupyter and editor metadata
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# Spark, Kafka, and runtime state
+checkpoints/
+metastore_db/
+spark-warehouse/
+derby.log
+*.crc
+
+# Generated outputs; keep only the committed reference summary
+outputs/*
+!outputs/
+!outputs/reference_batch_summary.json
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
